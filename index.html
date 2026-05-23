@@ -1,2 +1,59 @@
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard | Pinnacle Labs Internship</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <header>
+            <h1>Weather Dashboard</h1>
+            <p class="subtitle">Real-time Global Weather Insights</p>
+        </header>
+
+        <main class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    placeholder="Enter city name (e.g., Kolkata, London)..." 
+                    aria-label="City Name"
+                    autocomplete="off"
+                >
+                <button id="search-btn">Search</button>
+            </div>
+            <div id="error-msg" class="error-container" aria-live="polite"></div>
+        </main>
+
+        <section id="weather-card" class="weather-card hidden">
+            <div class="weather-main">
+                <h2 id="city-name">City Name</h2>
+                <p id="weather-desc" class="description">Scattered Clouds</p>
+                <div class="temp-container">
+                    <span id="temperature">--</span><span class="unit">°C</span>
+                </div>
+            </div>
+
+            <div class="weather-details-grid">
+                <div class="detail-item">
+                    <span class="label">Humidity</span>
+                    <span id="humidity" class="value">-- %</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Wind Speed</span>
+                    <span id="wind-speed" class="value">-- m/s</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Pressure</span>
+                    <span id="pressure" class="value">-- hPa</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
